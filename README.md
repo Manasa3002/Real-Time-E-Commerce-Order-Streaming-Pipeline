@@ -22,7 +22,7 @@ Gets random names from the API. Sends the name data to Kafka topics every 10 sec
 Run the following command to clone the necessary repo on your local
 
 ```bash
-git clone https://github.com/dogukannulu/docker-airflow.git
+git clone [https://github.com/dogukannulu/docker-airflow.git](https://github.com/Manasa3002/Real-Time-E-Commerce-Order-Streaming-Pipeline)
 ```
 After cloning the repo, run the following command only once:
 
